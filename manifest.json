@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "OkPick",
+  "description": "Pick a pixel from the current tab and copy it in every useful color format.",
+  "version": "0.1.0",
+  "permissions": ["activeTab", "clipboardWrite", "scripting", "storage", "tabs", "sidePanel"],
+  "action": {
+    "default_title": "OkPick",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "okpick-48.png",
+      "128": "okpick-128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  }
+}
