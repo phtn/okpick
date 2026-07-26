@@ -8,8 +8,10 @@
     "default_title": "OkPick",
     "default_popup": "popup.html",
     "default_icon": {
-      "48": "okpick-48.png",
-      "128": "okpick-128.png"
+      "16": "icons/okpick-48.png",
+      "32": "icons/okpick-48.png",
+      "48": "icons/okpick-48.png",
+      "128": "icons/okpick-128.png"
     }
   },
   "background": {
@@ -18,5 +20,8 @@
   },
   "side_panel": {
     "default_path": "sidepanel.html"
+  },
+  "popup": {
+    "default_path": "popup.html"
   }
 }
